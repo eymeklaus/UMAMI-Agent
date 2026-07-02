@@ -1,10 +1,12 @@
 import os
-from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
+import streamlit as st
 
+from dotenv import load_dotenv
+# Only affects local development
 load_dotenv()
 
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+OPENAI_API_KEY = st.secrets.get("OPENAI_API_KEY") or os.getenv("OPENAI_API_KEY")
 
 if not OPENAI_API_KEY:
     raise ValueError("OPENAI_API_KEY not found.")
