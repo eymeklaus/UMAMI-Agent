@@ -1,11 +1,9 @@
 # **UMAMI-Agent**
-![bike](image/agent.png)
 
 ## Project Overview:
 UMAMI is an AI-powered culinary assistant designed to make recipe recommendations more reliable and personalized. Unlike traditional AI chatbots that rely primarily on a language model, UMAMI grounds every response in a structured recipe database using a LangChain SQL Agent. The system integrates more than 50,000 recipes with allergen and ingredient substitution data, enabling users to search recipes naturally while receiving accurate recommendations, allergy-aware suggestions, nutritional information, and ingredient alternatives. The project demonstrates the complete data pipeline—from data collection and database design to AI integration, deployment, and visualization.
 
-**Objective**: 
-Develop an intelligent recipe assistant that recommendations by combining Large Language Models with a structured recipe database.
+![bike](image/agent.png)
 
 ## 📁 Key Features
 
@@ -32,24 +30,25 @@ The raw data consisted of three datasets:
 ---
 ## :hammer_and_pick: Technologies Used
 | Data Engineering | AI |Deployment|Visualization|
+|:----:|:-----:|:-----:|:-----:|
 |Python|GPT-4o-mini|Streamlit|Tableau|
 |Pandas|LangChain SQL Agent|SQLite|
 |SQLite|OpenAI API|GitHub|
 
 ---
 ## ✨ The Presentation can be found in the next link: 
-https://docs.google.com/presentation/d/11b0Nvh9QrCCUVEf5R9tyLmSYHWPkwfuwgqhVl_tku8k/edit?slide=id.g3f0fa11d427_0_700#slide=id.g3f0fa11d427_0_700
+https://docs.google.com/presentation/d/11b0Nvh9QrCCUVEf5R9tyLmSYHWPkwfuwgqhVl_tku8k/edit?slide=id.gc6f83aa91_0_79#slide=id.gc6f83aa91_0_79
 
 ---
 ## :white_check_mark: Citations:
-Build a SQL agent, LangChain Docs
+Build a SQL agent, LangChain Docs:
 https://docs.langchain.com/oss/python/langchain/sql-agent
 
-Advanced-RAG-Series
+Advanced-RAG-Series:
 https://github.com/Farzad-R/Advanced-QA-and-RAG-Series
 
-Allergenic Food Database, University of Manchester"
+Allergenic Food Database, University of Manchester:
 http://research.bmh.manchester.ac.uk/informall/allergenic-foods/
 
-Ingredient Substitution 
+Ingredient Substitution:
 https://www.ndsu.edu/agriculture/extension/publications/ingredient-substitutions
