@@ -10,3 +10,5 @@ data/csv_xlsx/
 .vscode/
 .DS_Store
 Thumbs.db
+
+tableau_graphics/
