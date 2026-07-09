@@ -11,4 +11,4 @@ data/csv_xlsx/
 .DS_Store
 Thumbs.db
 
-tableau_graphics/
+data/data_tableau/
