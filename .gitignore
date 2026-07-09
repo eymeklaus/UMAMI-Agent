@@ -11,4 +11,4 @@ data/csv_xlsx/
 .DS_Store
 Thumbs.db
 
-data/data_tableau/
+tableau/df_merged.csv
